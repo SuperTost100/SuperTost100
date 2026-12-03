@@ -4,11 +4,11 @@ I live in Turin, Italy. I write software for two things: studying with less fric
 
 ## cli-funnel
 
-[cli-funnel](https://github.com/SuperTost100/cli-funnel) lets you call Claude Code, Codex, Cursor Agent and Antigravity like an API. Each CLI has its own flags, event format, login and model list. cli-funnel turns them into one call, one event stream and one result shape, and your runs count against the subscription you already have instead of an API bill. It also runs an OpenAI-compatible server, so any OpenAI SDK can use it, and ships React components for picking a model and signing in.
+[cli-funnel](https://github.com/SuperTost100/cli-funnel) lets you call Claude Code, Codex, Cursor Agent and Antigravity like an API. Each CLI has its own flags, event format, login and model list. cli-funnel turns them into one call, one event stream and one result shape, and your runs count against the subscription you already have instead of an API bill. The same call also reaches the Anthropic, OpenAI and Gemini APIs with a key, and local models through Ollama. It runs an OpenAI-compatible server, so any OpenAI SDK can use it, and ships React components for picking a model and signing in.
 
 ## Tost Work
 
-[Tost Work](https://github.com/SuperTost100/tost-work) is a desktop app for doing everyday work with AI on your own files. Pick a project folder and say what you need. It runs Codex or Claude Code on your ChatGPT or Claude subscription, asks when it isn't sure, and shows you every file it changed. It's in alpha, with Mac builds first.
+[Tost Work](https://github.com/SuperTost100/tost-work) is a desktop app for doing everyday work with AI on your own files. Pick a project folder and say what you need. It runs Codex or Claude Code on your ChatGPT or Claude subscription, or with an API key, asks when it isn't sure, and shows you every file it changed. Skills teach it how you work, and jobs run a request on a schedule. It runs on Mac, Windows and Linux, and every build so far is a test pre-release.
 
 ## Politost
 
@@ -23,5 +23,5 @@ Interactive textbooks and study tools for students.
 ## Tools
 
 - [Rosettost](https://github.com/SuperTost100/rosettost): turns Windows apps into native Apple Silicon Mac apps ahead of time, with no emulator, virtual machine or Wine. PuTTY, Notepad++ and command-line tools like curl, ripgrep and Python already run.
-- [IWantAds](https://github.com/SuperTost100/IWantAds): a Zen Browser mod that switches your ad blockers off with one click, or on the sites you list.
-- [areadidattica](https://github.com/SuperTost100/areadidattica-cli): your PoliTO course avvisi, school messages and deadlines as a small JSON API on your own computer, so a script or a bot can read them.
+- [IWantAds](https://github.com/SuperTost100/IWantAds): a mod for Zen and other Firefox-based browsers that switches your ad blockers and privacy extensions off with one click, or on the sites you list.
+- [areadidattica](https://github.com/SuperTost100/areadidattica-cli): your PoliTO course avvisi, messages, deadlines, course files, timetable, exams and grades as JSON on your own computer, through a command for agents and scripts and a small local API.
