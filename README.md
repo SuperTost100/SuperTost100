@@ -8,7 +8,7 @@ I live in Turin, Italy. I write software for two things: studying with less fric
 
 ## Tost Work
 
-[Tost Work](https://github.com/SuperTost100/tost-work) is a desktop app for doing everyday work with AI on your own files. Pick a project folder and say what you need. It runs Codex or Claude Code on your ChatGPT or Claude subscription, or with an API key, asks when it isn't sure, and shows you every file it changed. Skills teach it how you work, and jobs run a request on a schedule. It runs on Mac, Windows and Linux, and every build so far is a test pre-release.
+[Tost Work](https://github.com/SuperTost100/tost-work) is a desktop app for doing everyday work with AI on your own files. Pick a project folder and say what you need. It runs Codex or Claude Code on your ChatGPT or Claude subscription, or with an API key, asks when it isn't sure, and shows you every file it changed. Skills teach it how you work, and jobs run a request on a schedule. It runs on Mac, Windows and Linux, and it's in alpha: 0.1.0-alpha is the first release, and the versions ending in `-dev` are test builds.
 
 ## Politost
 
