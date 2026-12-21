@@ -23,5 +23,6 @@ Interactive textbooks and study tools for students.
 ## Tools
 
 - [Rosettost](https://github.com/SuperTost100/rosettost): turns Windows apps into native Apple Silicon Mac apps ahead of time, with no emulator, virtual machine or Wine. PuTTY, Notepad++ and command-line tools like curl, ripgrep and Python already run.
+- [Strillo](https://github.com/SuperTost100/strillo): a Mac notes app that keeps your notes on screen and, when one is due, covers every display while a furious sergeant reads it aloud. Add a note by saying one sentence, in English or Italian.
 - [IWantAds](https://github.com/SuperTost100/IWantAds): a mod for Zen and other Firefox-based browsers that switches your ad blockers and privacy extensions off with one click, or on the sites you list.
 - [areadidattica](https://github.com/SuperTost100/areadidattica-cli): your PoliTO course avvisi, messages, deadlines, course files, timetable, exams and grades as JSON on your own computer, through a command for agents and scripts and a small local API.
